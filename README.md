@@ -87,6 +87,7 @@ This is a cheap last step for an AI that writes reports: send `wrong` back to it
 
 ## Related tools
 
+- [clockwitness](https://github.com/azimkhanrazdva/clockwitness): which log has a wrong clock, and why
 - [logtheater](https://github.com/azimkhanrazdva/logtheater): Windows logs with one attack inside and the exact answer key
 - [triagetwins](https://github.com/azimkhanrazdva/triagetwins): tests whether unimportant details change the verdict
 - [logbait](https://github.com/azimkhanrazdva/logbait): tests whether an attacker's text in a log can close an alert
