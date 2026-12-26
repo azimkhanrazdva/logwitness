@@ -1,0 +1,21 @@
+{"@timestamp": "2026-11-12T22:00:42Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:00:51Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:01:07Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:01:49Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:02:31Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:03:10Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:03:15Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:03:53Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:04:32Z", "host.name": "SRV-DEPLOY56", "event.action": "logon-failed", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:04:59Z", "host.name": "SRV-DEPLOY56", "event.action": "logged-in", "source.ip": "203.0.113.167", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:05:04Z", "host.name": "SRV-DEPLOY56", "event.action": "process-created", "process.executable": "C:\\ProgramData\\backup\\store319.exe", "process.hash.sha256": "8d116ece1738f7d93d9c172411e20b8f6b0d549b6f03675a1600a35a099950d8", "user.name": "svc_deploy78"}
+{"@timestamp": "2026-11-12T22:05:20Z", "host.name": "SRV-DEPLOY56", "event.action": "dns-query", "dns.question.name": "audit159.example.net", "process.executable": "C:\\ProgramData\\backup\\store319.exe"}
+{"@timestamp": "2026-11-12T22:05:24Z", "host.name": "SRV-DEPLOY56", "event.action": "connection", "destination.ip": "198.51.100.13", "destination.port": 28846, "process.executable": "C:\\ProgramData\\backup\\store319.exe"}
+{"@timestamp": "2026-11-12T22:05:33Z", "host.name": "SRV-DEPLOY56", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.1.75", "user.name": "user_26"}
+{"@timestamp": "2026-11-12T22:06:11Z", "host.name": "SRV-DEPLOY56", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.2.144", "user.name": "user_11"}
+{"@timestamp": "2026-11-12T22:06:16Z", "host.name": "SRV-DEPLOY56", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.1.96", "user.name": "user_6"}
+{"@timestamp": "2026-11-12T22:06:47Z", "host.name": "SRV-DEPLOY56", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.1.128", "user.name": "user_34"}
+{"@timestamp": "2026-11-12T22:07:33Z", "host.name": "SRV-DEPLOY56", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.3.93", "user.name": "user_19"}
+{"@timestamp": "2026-11-12T22:08:06Z", "host.name": "SRV-DEPLOY56", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.1.21", "user.name": "user_36"}
+{"@timestamp": "2026-11-12T22:08:12Z", "host.name": "SRV-DEPLOY56", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.2.187", "user.name": "user_28"}
+{"@timestamp": "2026-11-12T22:08:23Z", "host.name": "SRV-DEPLOY56", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.132", "user.name": "user_26"}

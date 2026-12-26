@@ -1,0 +1,22 @@
+{"@timestamp": "2026-11-12T10:40:13Z", "host.name": "SRV-REPORT41", "event.action": "logon-failed", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:40:46Z", "host.name": "SRV-REPORT41", "event.action": "logon-failed", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:41:02Z", "host.name": "SRV-REPORT41", "event.action": "logon-failed", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:41:05Z", "host.name": "SRV-REPORT41", "event.action": "logon-failed", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:41:51Z", "host.name": "SRV-REPORT41", "event.action": "logon-failed", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:42:10Z", "host.name": "SRV-REPORT41", "event.action": "logon-failed", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:42:45Z", "host.name": "SRV-REPORT41", "event.action": "logon-failed", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:43:13Z", "host.name": "SRV-REPORT41", "event.action": "logged-in", "source.ip": "203.0.113.33", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:43:45Z", "host.name": "SRV-REPORT41", "event.action": "process-created", "process.executable": "C:\\ProgramData\\print\\print757.exe", "process.hash.sha256": "31360a4092b850ad7eb72f8263f65da874007cb47cc661e97589ca4a07c15471", "user.name": "svc_backup20"}
+{"@timestamp": "2026-11-12T10:44:11Z", "host.name": "SRV-REPORT41", "event.action": "dns-query", "dns.question.name": "store314.example.net", "process.executable": "C:\\ProgramData\\print\\print757.exe"}
+{"@timestamp": "2026-11-12T10:44:59Z", "host.name": "SRV-REPORT41", "event.action": "connection", "destination.ip": "198.51.100.50", "destination.port": 59833, "process.executable": "C:\\ProgramData\\print\\print757.exe"}
+{"@timestamp": "2026-11-12T10:45:25Z", "host.name": "SRV-REPORT41", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.0.170", "user.name": "user_16"}
+{"@timestamp": "2026-11-12T10:46:11Z", "host.name": "SRV-REPORT41", "event.action": "connection", "destination.port": 80, "source.ip": "10.0.3.28", "user.name": "user_3"}
+{"@timestamp": "2026-11-12T10:46:22Z", "host.name": "SRV-REPORT41", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.0.128", "user.name": "user_33"}
+{"@timestamp": "2026-11-12T10:46:36Z", "host.name": "SRV-REPORT41", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.0.139", "user.name": "user_2"}
+{"@timestamp": "2026-11-12T10:47:15Z", "host.name": "SRV-REPORT41", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.1.243", "user.name": "user_37"}
+{"@timestamp": "2026-11-12T10:47:25Z", "host.name": "SRV-REPORT41", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.3.74", "user.name": "user_35"}
+{"@timestamp": "2026-11-12T10:48:11Z", "host.name": "SRV-REPORT41", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.1.196", "user.name": "user_38"}
+{"@timestamp": "2026-11-12T10:48:52Z", "host.name": "SRV-REPORT41", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.2.180", "user.name": "user_22"}
+{"@timestamp": "2026-11-12T10:49:12Z", "host.name": "SRV-REPORT41", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.1.80", "user.name": "user_9"}
+{"@timestamp": "2026-11-12T10:49:29Z", "host.name": "SRV-REPORT41", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.207", "user.name": "user_32"}
+{"@timestamp": "2026-11-12T10:49:33Z", "host.name": "SRV-REPORT41", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.76", "user.name": "user_21"}

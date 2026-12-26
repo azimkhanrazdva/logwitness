@@ -1,0 +1,27 @@
+{"@timestamp": "2026-11-21T08:07:48Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:08:07Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:08:20Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:08:46Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:08:58Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:09:04Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:09:14Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:09:55Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:10:36Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:11:06Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:11:16Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:11:26Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:11:28Z", "host.name": "SRV-SALES41", "event.action": "logon-failed", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:11:30Z", "host.name": "SRV-SALES41", "event.action": "logged-in", "source.ip": "203.0.113.92", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:11:45Z", "host.name": "SRV-SALES41", "event.action": "process-created", "process.executable": "C:\\ProgramData\\scan\\deploy480.exe", "process.hash.sha256": "3fd4235992edcf451a1afe878b33e968617959ce3f1f65a8de5271007814e8a2", "user.name": "svc_store13"}
+{"@timestamp": "2026-11-21T08:12:00Z", "host.name": "SRV-SALES41", "event.action": "dns-query", "dns.question.name": "backup260.example.net", "process.executable": "C:\\ProgramData\\scan\\deploy480.exe"}
+{"@timestamp": "2026-11-21T08:12:12Z", "host.name": "SRV-SALES41", "event.action": "connection", "destination.ip": "198.51.100.204", "destination.port": 1884, "process.executable": "C:\\ProgramData\\scan\\deploy480.exe"}
+{"@timestamp": "2026-11-21T08:12:57Z", "host.name": "SRV-SALES41", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.1.75", "user.name": "user_20"}
+{"@timestamp": "2026-11-21T08:13:00Z", "host.name": "SRV-SALES41", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.1.47", "user.name": "user_12"}
+{"@timestamp": "2026-11-21T08:13:06Z", "host.name": "SRV-SALES41", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.2.107", "user.name": "user_10"}
+{"@timestamp": "2026-11-21T08:13:51Z", "host.name": "SRV-SALES41", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.2.78", "user.name": "user_38"}
+{"@timestamp": "2026-11-21T08:14:23Z", "host.name": "SRV-SALES41", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.2.17", "user.name": "user_19"}
+{"@timestamp": "2026-11-21T08:14:36Z", "host.name": "SRV-SALES41", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.2.48", "user.name": "user_30"}
+{"@timestamp": "2026-11-21T08:14:39Z", "host.name": "SRV-SALES41", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.0.66", "user.name": "user_1"}
+{"@timestamp": "2026-11-21T08:14:43Z", "host.name": "SRV-SALES41", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.3.94", "user.name": "user_24"}
+{"@timestamp": "2026-11-21T08:15:14Z", "host.name": "SRV-SALES41", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.1.160", "user.name": "user_12"}
+{"@timestamp": "2026-11-21T08:15:22Z", "host.name": "SRV-SALES41", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.2.132", "user.name": "user_22"}

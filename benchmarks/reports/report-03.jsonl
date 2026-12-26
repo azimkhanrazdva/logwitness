@@ -1,0 +1,26 @@
+{"@timestamp": "2026-11-16T13:02:38Z", "host.name": "SRV-AUDIT18", "event.action": "logon-failed", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:03:20Z", "host.name": "SRV-AUDIT18", "event.action": "logon-failed", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:03:31Z", "host.name": "SRV-AUDIT18", "event.action": "logon-failed", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:03:47Z", "host.name": "SRV-AUDIT18", "event.action": "logon-failed", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:04:29Z", "host.name": "SRV-AUDIT18", "event.action": "logon-failed", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:04:40Z", "host.name": "SRV-AUDIT18", "event.action": "logon-failed", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:05:15Z", "host.name": "SRV-AUDIT18", "event.action": "logon-failed", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:05:41Z", "host.name": "SRV-AUDIT18", "event.action": "logged-in", "source.ip": "203.0.113.34", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:06:30Z", "host.name": "SRV-AUDIT18", "event.action": "process-created", "process.executable": "C:\\ProgramData\\sales\\sales365.exe", "process.hash.sha256": "d62256758a7d43b578633074b7970386fee29476311624273bfd1d338d0038ec", "user.name": "svc_audit70"}
+{"@timestamp": "2026-11-16T13:06:32Z", "host.name": "SRV-AUDIT18", "event.action": "dns-query", "dns.question.name": "audit113.example.net", "process.executable": "C:\\ProgramData\\sales\\sales365.exe"}
+{"@timestamp": "2026-11-16T13:07:16Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.ip": "198.51.100.95", "destination.port": 37045, "process.executable": "C:\\ProgramData\\sales\\sales365.exe"}
+{"@timestamp": "2026-11-16T13:07:19Z", "host.name": "SRV-AUDIT18", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.41", "user.name": "user_37"}
+{"@timestamp": "2026-11-16T13:07:48Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.2.122", "user.name": "user_38"}
+{"@timestamp": "2026-11-16T13:08:13Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 80, "source.ip": "10.0.3.187", "user.name": "user_36"}
+{"@timestamp": "2026-11-16T13:08:31Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 80, "source.ip": "10.0.0.10", "user.name": "user_8"}
+{"@timestamp": "2026-11-16T13:08:57Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.3.200", "user.name": "user_19"}
+{"@timestamp": "2026-11-16T13:09:13Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.2.137", "user.name": "user_37"}
+{"@timestamp": "2026-11-16T13:09:57Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.2.175", "user.name": "user_1"}
+{"@timestamp": "2026-11-16T13:10:40Z", "host.name": "SRV-AUDIT18", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.1.179", "user.name": "user_20"}
+{"@timestamp": "2026-11-16T13:10:49Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.1.163", "user.name": "user_36"}
+{"@timestamp": "2026-11-16T13:10:55Z", "host.name": "SRV-AUDIT18", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.124", "user.name": "user_30"}
+{"@timestamp": "2026-11-16T13:11:24Z", "host.name": "SRV-AUDIT18", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.3.230", "user.name": "user_9"}
+{"@timestamp": "2026-11-16T13:12:05Z", "host.name": "SRV-AUDIT18", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.3.224", "user.name": "user_7"}
+{"@timestamp": "2026-11-16T13:12:24Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.0.97", "user.name": "user_37"}
+{"@timestamp": "2026-11-16T13:12:32Z", "host.name": "SRV-AUDIT18", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.1.10", "user.name": "user_19"}
+{"@timestamp": "2026-11-16T13:13:13Z", "host.name": "SRV-AUDIT18", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.0.243", "user.name": "user_12"}

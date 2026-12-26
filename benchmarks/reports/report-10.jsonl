@@ -1,0 +1,23 @@
+{"@timestamp": "2026-11-13T17:51:13Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:51:23Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:52:03Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:52:27Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:52:53Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:53:21Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:53:41Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:54:26Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:54:44Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:55:15Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:55:28Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:56:13Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:56:34Z", "host.name": "SRV-SALES72", "event.action": "logon-failed", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:57:18Z", "host.name": "SRV-SALES72", "event.action": "logged-in", "source.ip": "203.0.113.124", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:57:43Z", "host.name": "SRV-SALES72", "event.action": "process-created", "process.executable": "C:\\ProgramData\\backup\\report135.exe", "process.hash.sha256": "bedc25e6f3ebcf12f3d06f863fffc830137a977753e8eb437d763fb9854a9657", "user.name": "svc_backup36"}
+{"@timestamp": "2026-11-13T17:57:53Z", "host.name": "SRV-SALES72", "event.action": "dns-query", "dns.question.name": "mail769.example.net", "process.executable": "C:\\ProgramData\\backup\\report135.exe"}
+{"@timestamp": "2026-11-13T17:58:24Z", "host.name": "SRV-SALES72", "event.action": "connection", "destination.ip": "198.51.100.148", "destination.port": 24693, "process.executable": "C:\\ProgramData\\backup\\report135.exe"}
+{"@timestamp": "2026-11-13T17:59:03Z", "host.name": "SRV-SALES72", "event.action": "connection", "destination.port": 80, "source.ip": "10.0.1.249", "user.name": "user_28"}
+{"@timestamp": "2026-11-13T17:59:39Z", "host.name": "SRV-SALES72", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.61", "user.name": "user_8"}
+{"@timestamp": "2026-11-13T18:00:16Z", "host.name": "SRV-SALES72", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.2.198", "user.name": "user_15"}
+{"@timestamp": "2026-11-13T18:00:55Z", "host.name": "SRV-SALES72", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.3.112", "user.name": "user_30"}
+{"@timestamp": "2026-11-13T18:01:23Z", "host.name": "SRV-SALES72", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.2.217", "user.name": "user_32"}
+{"@timestamp": "2026-11-13T18:02:03Z", "host.name": "SRV-SALES72", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.1.10", "user.name": "user_2"}

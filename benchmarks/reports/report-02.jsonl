@@ -1,0 +1,15 @@
+{"@timestamp": "2026-11-05T09:26:54Z", "host.name": "SRV-MAIL42", "event.action": "logon-failed", "source.ip": "203.0.113.93", "user.name": "svc_report95"}
+{"@timestamp": "2026-11-05T09:27:30Z", "host.name": "SRV-MAIL42", "event.action": "logon-failed", "source.ip": "203.0.113.93", "user.name": "svc_report95"}
+{"@timestamp": "2026-11-05T09:28:00Z", "host.name": "SRV-MAIL42", "event.action": "logon-failed", "source.ip": "203.0.113.93", "user.name": "svc_report95"}
+{"@timestamp": "2026-11-05T09:28:34Z", "host.name": "SRV-MAIL42", "event.action": "logon-failed", "source.ip": "203.0.113.93", "user.name": "svc_report95"}
+{"@timestamp": "2026-11-05T09:28:53Z", "host.name": "SRV-MAIL42", "event.action": "logged-in", "source.ip": "203.0.113.93", "user.name": "svc_report95"}
+{"@timestamp": "2026-11-05T09:28:57Z", "host.name": "SRV-MAIL42", "event.action": "process-created", "process.executable": "C:\\ProgramData\\store\\audit136.exe", "process.hash.sha256": "cdbd47d364be8049a372db8f6e405d93ffed9235288bc781ae66267594c9c950", "user.name": "svc_report95"}
+{"@timestamp": "2026-11-05T09:29:00Z", "host.name": "SRV-MAIL42", "event.action": "dns-query", "dns.question.name": "audit317.example.net", "process.executable": "C:\\ProgramData\\store\\audit136.exe"}
+{"@timestamp": "2026-11-05T09:29:25Z", "host.name": "SRV-MAIL42", "event.action": "connection", "destination.ip": "198.51.100.214", "destination.port": 48408, "process.executable": "C:\\ProgramData\\store\\audit136.exe"}
+{"@timestamp": "2026-11-05T09:30:00Z", "host.name": "SRV-MAIL42", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.3.239", "user.name": "user_20"}
+{"@timestamp": "2026-11-05T09:30:03Z", "host.name": "SRV-MAIL42", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.1.144", "user.name": "user_11"}
+{"@timestamp": "2026-11-05T09:30:37Z", "host.name": "SRV-MAIL42", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.1.84", "user.name": "user_11"}
+{"@timestamp": "2026-11-05T09:31:05Z", "host.name": "SRV-MAIL42", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.2.132", "user.name": "user_35"}
+{"@timestamp": "2026-11-05T09:31:35Z", "host.name": "SRV-MAIL42", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.2.203", "user.name": "user_37"}
+{"@timestamp": "2026-11-05T09:32:10Z", "host.name": "SRV-MAIL42", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.1.245", "user.name": "user_25"}
+{"@timestamp": "2026-11-05T09:32:44Z", "host.name": "SRV-MAIL42", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.1.126", "user.name": "user_17"}

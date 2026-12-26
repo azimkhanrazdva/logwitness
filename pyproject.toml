@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logwitness"
+description = "Check every IP, hash, domain, time and number in an AI-written incident report against the logs"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dynamic = ["version"]
+dependencies = []
+keywords = ["soc", "dfir", "incident-response", "llm", "hallucination", "security", "logs"]
+
+[project.optional-dependencies]
+dev = ["mypy>=1.11", "pytest>=8.2", "ruff>=0.6"]
+
+[project.scripts]
+logwitness = "logwitness.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "logwitness.__version__" }
+
+[tool.setuptools.package-data]
+logwitness = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S603"]
+"benchmarks/*" = ["S311"]
+
+[tool.mypy]
+strict = true
+packages = ["logwitness"]

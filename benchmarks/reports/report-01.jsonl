@@ -1,0 +1,25 @@
+{"@timestamp": "2026-11-22T19:21:57Z", "host.name": "SRV-SALES67", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:22:27Z", "host.name": "SRV-SALES67", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:22:46Z", "host.name": "SRV-SALES67", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:23:34Z", "host.name": "SRV-SALES67", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:23:50Z", "host.name": "SRV-SALES67", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:24:29Z", "host.name": "SRV-SALES67", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:24:37Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "source.ip": "203.0.113.196", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:24:59Z", "host.name": "SRV-SALES67", "event.action": "process-created", "process.executable": "C:\\ProgramData\\backup\\print907.exe", "process.hash.sha256": "6ec9d28663ca828dd5f4b3b2e4b06ce60741c7a87ce42c8218072e8c35bf992d", "user.name": "svc_mail25"}
+{"@timestamp": "2026-11-22T19:25:02Z", "host.name": "SRV-SALES67", "event.action": "dns-query", "dns.question.name": "sales767.example.net", "process.executable": "C:\\ProgramData\\backup\\print907.exe"}
+{"@timestamp": "2026-11-22T19:25:05Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.ip": "198.51.100.17", "destination.port": 40834, "process.executable": "C:\\ProgramData\\backup\\print907.exe"}
+{"@timestamp": "2026-11-22T19:25:50Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.167", "user.name": "user_34"}
+{"@timestamp": "2026-11-22T19:26:06Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.1.249", "user.name": "user_27"}
+{"@timestamp": "2026-11-22T19:26:22Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.3.241", "user.name": "user_31"}
+{"@timestamp": "2026-11-22T19:26:50Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.port": 80, "source.ip": "10.0.1.195", "user.name": "user_29"}
+{"@timestamp": "2026-11-22T19:27:13Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.0.48", "user.name": "user_18"}
+{"@timestamp": "2026-11-22T19:27:52Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.3.130", "user.name": "user_12"}
+{"@timestamp": "2026-11-22T19:27:56Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.3.217", "user.name": "user_32"}
+{"@timestamp": "2026-11-22T19:28:09Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.3.63", "user.name": "user_25"}
+{"@timestamp": "2026-11-22T19:28:53Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.2.141", "user.name": "user_23"}
+{"@timestamp": "2026-11-22T19:29:26Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.0.200", "user.name": "user_10"}
+{"@timestamp": "2026-11-22T19:30:07Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.0.121", "user.name": "user_2"}
+{"@timestamp": "2026-11-22T19:30:23Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.3.166", "user.name": "user_10"}
+{"@timestamp": "2026-11-22T19:30:57Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 443, "source.ip": "10.0.0.198", "user.name": "user_12"}
+{"@timestamp": "2026-11-22T19:31:16Z", "host.name": "SRV-SALES67", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.2.244", "user.name": "user_36"}
+{"@timestamp": "2026-11-22T19:31:53Z", "host.name": "SRV-SALES67", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.0.99", "user.name": "user_32"}

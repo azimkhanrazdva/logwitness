@@ -1,0 +1,24 @@
+{"@timestamp": "2026-11-15T02:33:47Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:34:32Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:34:40Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:34:54Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:35:32Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:36:09Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:36:55Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:37:43Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:38:01Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:38:45Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:39:26Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:40:11Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:40:18Z", "host.name": "SRV-REPORT94", "event.action": "logon-failed", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:40:47Z", "host.name": "SRV-REPORT94", "event.action": "logged-in", "source.ip": "203.0.113.196", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:41:10Z", "host.name": "SRV-REPORT94", "event.action": "process-created", "process.executable": "C:\\ProgramData\\store\\build427.exe", "process.hash.sha256": "df5ca32ebad5ccc232b7228fcd4a55577d24b39645cf8aa4059a91e1c527e279", "user.name": "svc_backup10"}
+{"@timestamp": "2026-11-15T02:41:17Z", "host.name": "SRV-REPORT94", "event.action": "dns-query", "dns.question.name": "audit581.example.net", "process.executable": "C:\\ProgramData\\store\\build427.exe"}
+{"@timestamp": "2026-11-15T02:41:42Z", "host.name": "SRV-REPORT94", "event.action": "connection", "destination.ip": "198.51.100.67", "destination.port": 28157, "process.executable": "C:\\ProgramData\\store\\build427.exe"}
+{"@timestamp": "2026-11-15T02:41:50Z", "host.name": "SRV-REPORT94", "event.action": "connection", "destination.port": 445, "source.ip": "10.0.3.207", "user.name": "user_16"}
+{"@timestamp": "2026-11-15T02:42:29Z", "host.name": "SRV-REPORT94", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.1.180", "user.name": "user_18"}
+{"@timestamp": "2026-11-15T02:43:03Z", "host.name": "SRV-REPORT94", "event.action": "connection", "destination.port": 80, "source.ip": "10.0.1.212", "user.name": "user_23"}
+{"@timestamp": "2026-11-15T02:43:32Z", "host.name": "SRV-REPORT94", "event.action": "logged-in", "destination.port": 445, "source.ip": "10.0.0.163", "user.name": "user_23"}
+{"@timestamp": "2026-11-15T02:44:06Z", "host.name": "SRV-REPORT94", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.2.92", "user.name": "user_37"}
+{"@timestamp": "2026-11-15T02:44:54Z", "host.name": "SRV-REPORT94", "event.action": "connection", "destination.port": 443, "source.ip": "10.0.1.30", "user.name": "user_38"}
+{"@timestamp": "2026-11-15T02:45:34Z", "host.name": "SRV-REPORT94", "event.action": "logged-in", "destination.port": 80, "source.ip": "10.0.1.98", "user.name": "user_30"}
