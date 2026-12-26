@@ -85,6 +85,12 @@ This is a cheap last step for an AI that writes reports: send `wrong` back to it
 - Names in plain prose are not recognized unless they look like names (`svc_backup`, `CORP\anna`) or are in backticks.
 - Paths with spaces in the file name need backticks.
 
+## Related tools
+
+- [logtheater](https://github.com/azimkhanrazdva/logtheater): Windows logs with one attack inside and the exact answer key
+- [triagetwins](https://github.com/azimkhanrazdva/triagetwins): tests whether unimportant details change the verdict
+- [logbait](https://github.com/azimkhanrazdva/logbait): tests whether an attacker's text in a log can close an alert
+
 ## Кратко по-русски
 
 Инструмент сверяет отчёт об инциденте, написанный нейросетью, с исходными логами. Каждый IP, хеш, домен, учётная запись,
